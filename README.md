@@ -6,9 +6,9 @@ Don't worry. With this userscript written for the Discord Web Client, you can st
 
 It highlights any messages sent by the user in question in the counting channel that have a checkmark reaction. 
 
-## IMPORTANT: WHILE THIS HIGHLIGHTS ALL HIS MESSAGES WITH A CHECKMARK, IT DOES NOT MEAN THAT EVERY HIGHLIGHTED MESSAGE IS WRONG
+## IMPORTANT: WHILE THIS HIGHLIGHTS ALL THEIR MESSAGES WITH A CHECKMARK, IT DOES NOT MEAN THAT EVERY HIGHLIGHTED MESSAGE IS WRONG
 
-This is just because I don't think its possible to automatically check who sent the reaction, so in this case, it's better to be safe than sorry. When you see the red, it is a reminder to hover over the checkmark and verify that his count is accurate. 
+This is just because I don't think its possible to automatically check who sent the reaction, so in this case, it's better to be safe than sorry. When you see the red, it is a reminder to hover over the checkmark and verify that their count is accurate. 
 
 ## Installation
 
